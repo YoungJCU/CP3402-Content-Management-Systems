@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-i18n="login.title">登录 - ShopEase</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <img src="assets/logo.svg" alt="ShopEase" class="logo">
+        <span class="brand-name" data-i18n="brand.name">ShopEase</span>
+      </a>
+      <nav class="nav" id="main-nav">
+        <a href="./index.html" data-i18n="nav.home">首页</a>
+        <a href="./products.html" data-i18n="nav.products">产品</a>
+        <a href="./about.html" data-i18n="nav.about">关于</a>
+      </nav>
+      <div class="actions">
+        <div class="lang-toggle" role="tablist">
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <div id="auth-area" class="auth-area">
+          <a href="./login.html" data-i18n="nav.login">登录</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section style="padding:48px 0;max-width:720px;margin:0 auto">
+      <div class="login-card">
+        <h1 data-i18n="login.title">登录</h1>
+        <p class="lead" data-i18n="login.lead">这是一个前端演示登录（不会与服务器通信）。</p>
+        <form id="login-form">
+          <div class="form-row">
+            <label data-i18n="login.form.username">用户名<br><input id="username" data-i18n-placeholder="login.form.username.placeholder" name="username" type="text" required placeholder="输入你的名字"></label>
+          </div>
+          <div class="form-row">
+            <label data-i18n="login.form.email">邮箱（可选）<br><input id="email" data-i18n-placeholder="login.form.email.placeholder" name="email" type="email" placeholder="example@mail.com"></label>
+          </div>
+          <div style="height:12px"></div>
+          <button class="btn primary" type="submit" data-i18n="login.btn">登录</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="text-center" data-i18n="footer.copy">© 2026 ShopEase</p>
+    </div>
+  </footer>
+
+  <script>
+  // Simple client-side login — stores user in localStorage and redirects to首页
+  (function(){
+    const form = document.getElementById('login-form');
+    if(!form) return;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const nameEl = document.getElementById('username');
+      const emailEl = document.getElementById('email');
+      const name = nameEl && nameEl.value.trim();
+      const email = emailEl && emailEl.value.trim();
+      if(!name){ alert('请输入用户名'); return; }
+      const user = { name: name, email: email };
+      try{ localStorage.setItem('shop_user', JSON.stringify(user)); } catch(err){ console.error(err); }
+      alert('登录成功，欢迎 ' + name);
+      // use a short delay so user sees alert in some browsers
+      setTimeout(()=> location.href = './index.html', 150);
+    });
+  })();
+  </script>
+</body>
+</html>

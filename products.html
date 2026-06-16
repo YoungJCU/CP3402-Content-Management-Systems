@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-i18n="meta.title">产品 - ShopEase</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <img src="assets/logo.svg" alt="ShopEase" class="logo">
+        <span class="brand-name" data-i18n="brand.name">ShopEase</span>
+      </a>
+      <nav class="nav" id="main-nav">
+        <a href="./index.html" data-i18n="nav.home">首页</a>
+        <a href="./products.html" data-i18n="nav.products">产品</a>
+        <a href="./about.html" data-i18n="nav.about">关于</a>
+      </nav>
+      <div class="actions">
+        <div class="lang-toggle" role="tablist">
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <div id="auth-area" class="auth-area">
+          <a href="./login.html" data-i18n="nav.login">登录</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="container" style="padding:32px 0">
+      <h1 data-i18n="products.featured">产品目录</h1>
+      <p class="lead" data-i18n="products.lead">下面是 ShopEase 的一些示例商品。</p>
+
+      <div class="grid products-grid">
+        <article class="product card">
+          <img class="product-img" src="assets/product-lamp.svg" alt="" data-i18n-alt="product.lamp.alt">
+          <h4 data-i18n="product.lamp.name">简约台灯</h4>
+          <p class="price" data-i18n="product.lamp.price">¥129</p>
+          <p class="muted" data-i18n="product.lamp.desc">柔和灯光，适合卧室与书桌。</p>
+          <button class="btn add-to-cart" data-i18n="btn.addToCart">加入购物车</button>
+        </article>
+
+        <article class="product card">
+          <img class="product-img" src="assets/product-pillow.svg" alt="" data-i18n-alt="product.pillow.alt">
+          <h4 data-i18n="product.pillow.name">布艺抱枕</h4>
+          <p class="price" data-i18n="product.pillow.price">¥59</p>
+          <p class="muted" data-i18n="product.pillow.desc">高品质面料，易清洗。</p>
+          <button class="btn add-to-cart" data-i18n="btn.addToCart">加入购物车</button>
+        </article>
+
+        <article class="product card">
+          <img class="product-img" src="assets/product-mug.svg" alt="" data-i18n-alt="product.mug.alt">
+          <h4 data-i18n="product.mug.name">陶瓷杯</h4>
+          <p class="price" data-i18n="product.mug.price">¥39</p>
+          <p class="muted" data-i18n="product.mug.desc">手感细腻，适合日常使用。</p>
+          <button class="btn add-to-cart" data-i18n="btn.addToCart">加入购物车</button>
+        </article>
+
+        <article class="product card">
+          <img class="product-img" src="assets/product-charger.svg" alt="" data-i18n-alt="product.charger.alt">
+          <h4 data-i18n="product.charger.name">便携随行充</h4>
+          <p class="price" data-i18n="product.charger.price">¥189</p>
+          <p class="muted" data-i18n="product.charger.desc">小巧大容量，快速充电。</p>
+          <button class="btn add-to-cart" data-i18n="btn.addToCart">加入购物车</button>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="text-center" data-i18n="footer.copy">© 2026 ShopEase — 简洁购物原型</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

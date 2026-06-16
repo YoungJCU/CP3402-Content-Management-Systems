@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-i18n="meta.title">ShopEase — 轻量级购物软件</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="description" data-i18n="meta.description" content="简洁、有设计感的购物软件原型 — ShopEase。产品目录、项目介绍。">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <img src="assets/logo.svg" alt="ShopEase" class="logo">
+        <span class="brand-name" data-i18n="brand.name">ShopEase</span>
+      </a>
+      <nav class="nav" id="main-nav">
+        <a href="./index.html" data-i18n="nav.home">首页</a>
+        <a href="./products.html" data-i18n="nav.products">产品</a>
+        <a href="./about.html" data-i18n="nav.about">关于</a>
+      </nav>
+
+      <div class="actions">
+        <div class="lang-toggle" role="tablist">
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <div id="auth-area" class="auth-area">
+          <a href="./login.html" data-i18n="nav.login">登录</a>
+        </div>
+        <button class="cart-btn" id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+        <button class="nav-toggle" id="nav-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 data-i18n="hero.title">ShopEase — 将购物变得简单而优雅</h1>
+        <p class="lead" data-i18n="hero.lead">一个轻量级、设计感强的购物软件原型。</p>
+        <p>
+          <a class="btn primary" href="./products.html" data-i18n="btn.viewProducts">查看产品</a>
+          <a class="btn ghost" href="./about.html" data-i18n="btn.learnMore">了解更多</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="features container">
+      <h2 data-i18n="features.title">核心亮点</h2>
+      <div class="grid features-grid">
+        <article class="card">
+          <h3 data-i18n="feature.ui.title">简洁的界面</h3>
+          <p data-i18n="feature.ui.lead">以内容为中心的布局，减少干扰，提高转化率。</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="feature.scale.title">可扩展</h3>
+          <p data-i18n="feature.scale.lead">页面与组件分离，便于未来接入后台/API 或 CMS。</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="feature.interactive.title">轻量互动</h3>
+          <p data-i18n="feature.interactive.lead">用本地逻辑模拟加入购物车，后续可接入支付与库存。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h2 data-i18n="products.featured">精选产品</h2>
+      <div class="grid products-grid">
+        <article class="product card">
+          <img class="product-img" src="assets/product-lamp.svg" alt="" data-i18n-alt="product.lamp.alt">
+          <h4 data-i18n="product.lamp.name">简约台灯</h4>
+          <p class="price" data-i18n="product.lamp.price">¥129</p>
+          <button class="btn add-to-cart" data-i18n="btn.addToCart">加入购物车</button>
+        </article>
+        <article class="product card">
+          <img class="product-img" src="assets/product-pillow.svg" alt="" data-i18n-alt="product.pillow.alt">
+          <h4 data-i18n="product.pillow.name">布艺抱枕</h4>
+          <p class="price" data-i18n="product.pillow.price">¥59</p>
+          <button class="btn add-to-cart" data-i18n="btn.addToCart">加入购物车</button>
+        </article>
+        <article class="product card">
+          <img class="product-img" src="assets/product-mug.svg" alt="" data-i18n-alt="product.mug.alt">
+          <h4 data-i18n="product.mug.name">陶瓷杯</h4>
+          <p class="price" data-i18n="product.mug.price">¥39</p>
+          <button class="btn add-to-cart" data-i18n="btn.addToCart">加入购物车</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© 2026 ShopEase — 为你的创业项目打造一个简洁的购物原型。</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
